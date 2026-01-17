@@ -1,0 +1,4 @@
+gradio
+safetensors
+requests
+tqdm
